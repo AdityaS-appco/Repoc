@@ -1,0 +1,16 @@
+
+> portfolio@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 536ms
+
+○ Compiling / ...
+ GET / 200 in 5.6s (next.js: 5.0s, application-code: 547ms)
+[browser] Image with src "/profile.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ GET / 200 in 95ms (next.js: 5ms, application-code: 90ms)
+[browser] Image with src "/profile.png" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+ GET / 200 in 409ms (next.js: 112ms, application-code: 297ms)
+ GET / 200 in 72ms (next.js: 4ms, application-code: 69ms)
